@@ -9,7 +9,7 @@ import random
 def jugar():
     print("=== ADIVINA EL NÚMERO ===")
     secreto = random.randint(1, 100)
-    intentos = 5
+    intentos = 7
     print("He pensado un número entre 1 y 100.")
     print(f"Tienes {intentos} intentos. ¡Suerte!\n")
 
