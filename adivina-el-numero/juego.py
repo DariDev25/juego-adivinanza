@@ -32,6 +32,7 @@ def jugar():
         print(f"Te quedan {intentos} intento(s).\n")
 
     print(f"💀 Sin intentos. El número era {secreto}. ¡Juega otra vez!")
+    print("¡Gracias por participar!")
 
 if __name__ == "__main__":
     jugar()
