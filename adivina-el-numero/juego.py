@@ -10,10 +10,12 @@ def jugar():
     print("=== ADIVINA EL NÚMERO ===")
     secreto = random.randint(1, 100)
     intentos = 7
+    intentos_usados = 0
     print("He pensado un número entre 1 y 100.")
     print(f"Tienes {intentos} intentos. ¡Suerte!\n")
 
     while intentos > 0:
+        intentos_usados += 1
         try:
             numero = int(input("Tu número: "))
         except ValueError:
@@ -21,7 +23,9 @@ def jugar():
             continue
 
         if numero == secreto:
-            print("\n🎉 ¡GANASTE! Adivinaste el número secreto.")
+            print("\n🎉 ¡GANASTE! Adivinaste el número secreto.")        
+            print(f"Utilizaste {intentos_usados} intentos")
+            print("¡Gracias por participar!")
             return
         elif numero < secreto:
             print("El secreto es MAYOR ⬆")
@@ -32,6 +36,7 @@ def jugar():
         print(f"Te quedan {intentos} intento(s).\n")
 
     print(f"💀 Sin intentos. El número era {secreto}. ¡Juega otra vez!")
+    print(f"Utilizaste {intentos_usados} intentos")
     print("¡Gracias por participar!")
 
 if __name__ == "__main__":
