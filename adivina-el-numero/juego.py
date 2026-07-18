@@ -25,6 +25,8 @@ def jugar():
         if numero == secreto:
             print("\n🎉 ¡GANASTE! Adivinaste el número secreto.")        
             print(f"Utilizaste {intentos_usados} intentos")
+            puntos = intentos * 10
+            print(f"Puntos: {puntos}")
             print("¡Gracias por participar!")
             return
         elif numero < secreto:
