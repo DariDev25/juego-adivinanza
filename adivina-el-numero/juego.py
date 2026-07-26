@@ -43,8 +43,29 @@ def jugar():
     print(f"Utilizaste {intentos_usados} intentos")
     print("¡Gracias por participar!")
 
+def menu():
+    while True:
+        print("""
+        ========== Menu ==========
+        0.Salir 
+        1.Jugar
+        """)
+
+        opcion = input("Elige una opcion: ")
+        
+        if opcion == "0":
+            print("Programa finalizado")
+            break
+        elif opcion == "1":
+            jugar()
+        else:
+            print("ELige una opcion valida")
+            
+            #continue
+        
+
 if __name__ == "__main__":
-    jugar()
+    menu()
 
 # Ideas para tus commits 2 y 3 (elige cambios pequeños y claros):
 #  - Cambia los intentos de 5 a 7 y ajusta el mensaje inicial.
